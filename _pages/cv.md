@@ -31,14 +31,6 @@ Skills
 * Spectroscopy / photometry / radial velocities
 -->
 
-{% if site.publications.size > 0 %}
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-{% endif %}
-
 {% if site.talks.size > 0 %}
 Talks
 ======

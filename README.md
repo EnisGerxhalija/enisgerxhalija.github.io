@@ -12,27 +12,25 @@ Built with Jekyll from the [Academic Pages](https://github.com/academicpages/aca
 | Menu links | `_data/navigation.yml` |
 | Homepage | `_pages/about.md` |
 | CV | `_pages/cv.md` |
-| Publications | one `.md` file per paper in `_publications/` |
 | Talks | one `.md` file per talk in `_talks/` |
 | Teaching | one `.md` file per course in `_teaching/` |
 | Blog posts | `_posts/YYYY-MM-DD-title.md` |
-| PDFs (papers, slides, CV) | `files/` |
+| PDFs (slides, CV) | `files/` |
 | Images | `images/` |
 
-Publications, talks and teaching items are grouped on their pages by front matter. A minimal publication file:
+Talks and teaching items each live in their own file. A minimal talk file:
 
 ```markdown
 ---
-title: "Paper title"
-collection: publications
-category: manuscripts   # manuscripts | conferences | books
-permalink: /publication/2026-01-01-short-name
+title: "Talk title"
+collection: talks
+type: "Talk"
+permalink: /talks/2026-01-01-short-name
+venue: "Department seminar"
 date: 2026-01-01
-venue: "Journal name"
-paperurl: "https://arxiv.org/abs/..."
-citation: "Gerxhalija, E. et al. (2026). Paper title. Journal."
+location: "Cambridge, UK"
 ---
-Short abstract or summary.
+Short description of the talk.
 ```
 
 ## Previewing locally
