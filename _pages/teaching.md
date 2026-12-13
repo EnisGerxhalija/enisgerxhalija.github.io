@@ -10,7 +10,7 @@ hide_title: true
 
 University of Cambridge
 ======
-* Supervising the University of Cambridge 'NST Part IA: Scientific Computing 2026-27' course. Teaching how to plot graphs, fit curves and perform basic statistical analysis in python.  
+* Supervising the University of Cambridge 'NST Part IA: Scientific Computing 2026-27' course. Teaching first-year undergraduates how to plot graphs, fit curves and perform basic statistical analysis in python.  
 
 National Physical Laboratory
 ======
