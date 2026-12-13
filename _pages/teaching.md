@@ -7,8 +7,6 @@ author_profile: true
 
 {% include base_path %}
 
-Write your teaching information here in Markdown, for example:
-
 University of Cambridge
 ======
-* Supervising the University of Cambridge 'NST Part IA: Scientific Computing 2026-27' course. Involves teaching how to use matplotlib, curve fitting and statistical analysis in python.  
+* Supervising the University of Cambridge 'NST Part IA: Scientific Computing 2026-27' course. Teaching how to use plot graphs, curve fitting and perform basic statistical analysis in python.  
